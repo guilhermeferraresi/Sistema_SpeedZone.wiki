@@ -30,3 +30,9 @@ A Controller do usuário é um pouco mais complexa. O construtor dele instancia 
 
 <img width="1297" height="544" alt="image" src="https://github.com/user-attachments/assets/ff661f10-cd7d-4f62-a745-6921cd4a327a" />
 Temos a View de login que usa a classe Usuario para fazer login com os atributos de e-mail e senha. Nela é feita uma verificação para ver se o login foi realizado, caso tenha sido, ele muda a sessão da página, caso tenha falhado, ele exibe uma mensagem pro usuário falando para verificar os dados e inserir corretamente.
+<br/>
+<br/>
+
+<img width="541" height="348" alt="image" src="https://github.com/user-attachments/assets/d1b7f311-8741-4da8-bbfb-aed722ef72b4" />
+A parte de cadastro do usuário segue o mesmo código de cadastro do cartão, a diferença vai ser de qual repositório vem o método de cadastro.
+
