@@ -1,6 +1,6 @@
 # Detalhamento SpeedZone
 
-## Pasta wwwroot 
+## wwwroot 
 <img width="430" height="683" alt="image" src="https://github.com/user-attachments/assets/6f71c08f-3043-481d-9a59-56796a8b80c7" /><br>
 Nesta pasta ficaram as pastas contendo as imagens, os arquivos de estilização em CSS e os arquivos de código em JS para dar algumas funcionalidades adicionais no sistema. <br/>
 
@@ -46,3 +46,18 @@ No caso da Controller Pedido, ela precisou de três instâncias no construtor, u
 A View resumo vai retornar o método "ObterTodosPedidos" que vai listar todos os atributos escolhidos pelo cliente e listar eles na View (essa parte vai ser mostrada mais para frente).
 <br>
 Já a View da compra confere se o usuário está logado, se ele estiver ele retorna para a View e exibe o nome do cliente além de outras informações, senão, ela o direciona a página de login.
+
+## Libraries
+<img width="304" height="147" alt="image" src="https://github.com/user-attachments/assets/42926ed8-80ed-4b79-8b16-70fea03e663e" /><br>
+Aqui foi criado a pasta do Login e da Sessão, sendo uma servindo para armazenar os métodos de Login e GetUsuario, e a outra para gerenciar a sessão.
+
+### LoginUsuario
+Define a classe LoginUsuario, responsável por salvar um usuário logado na sessão e recuperar esse usuário depois. Ela faz isso transformando o objeto Usuario em JSON (serialização) para armazenar na sessão, e depois convertendo de volta para objeto (deserialização).<br>
+<img width="694" height="268" alt="image" src="https://github.com/user-attachments/assets/5840039e-7b9f-4337-a3a9-9577c2fffe67" /><br>
+Esse código possui uma chave usada para guardar o usuário dentro da sessão, além disso ele instancia um objeto no construtor responsável por manipular a sessão.
+<br>
+<br>
+
+<img width="831" height="476" alt="image" src="https://github.com/user-attachments/assets/2ccdefc8-deb3-4e2a-be1a-2c8a5e8d4fb3" />
+<br>
+Aqui temos os métodos de Login e GetUsuario. O primeiro vai converter o objeto Usuario em JSON para que ele possa ser armazenado na sessão. Já o segundo verifica se já tem um usuário salvo na sessão, se existir, esse converte novamente o JSON para o objeto Usuario e retorna ele, porém se não tiver ninguém salvo, ele retorna um valor nulo.
