@@ -131,3 +131,41 @@ Esse método retorna todos os pedidos cadastrados. A lista "pedidos" armazenará
 Depois, os dados são guardados no "DataTable" que funciona como uma tabela em memória. Após isso, o código converte cada linha da tabela em um novo objeto da classe "Pedido".
 <br>
 Por fim, será retornado uma lista que contem os pedidos obtidos.
+
+## Views
+<img width="376" height="631" alt="image" src="https://github.com/user-attachments/assets/4eebc35d-a9f7-4cb8-9610-ca5977dea9ee" />
+<br>
+Cada uma das pastas desse local possuem as View de suas respectivas Controllers.
+<br>
+O formato de código das Views é ".cshtml" que mistura C# com HTML, mas em sua maior elas são feitas usando HTML pois representam a parte visível precisam de uma ferramenta de marcação de texto.
+<br>
+<br>
+
+<img width="1234" height="134" alt="image" src="https://github.com/user-attachments/assets/0c3bca86-f566-4cd1-8364-3b8c55b05142" />
+<br>
+Aqui está um exemplo de uma funcionalidade do ASP.NET implementada pelo código HTML, ao invés de usar o "href", se usa o "asp-controller" e o "asp-action" para direcionar um link para uma certa página.
+<br>
+<br>
+
+<img width="612" height="64" alt="image" src="https://github.com/user-attachments/assets/26bb7f20-d59a-4315-8dd4-d58ee15c1309" />
+<br>
+Aqui passamos um "ViewBag" que carrega o nome do usuário que foi recebido na Controller.
+<br>
+<br>
+
+<img width="536" height="110" alt="image" src="https://github.com/user-attachments/assets/2e7e67bf-8eeb-421b-adca-1ae8a6f5e32b" />
+<br>
+Esse primeiro código indica que a view está recebendo da controller uma lista de objetos Pedido.
+<br>
+<br>
+
+<img width="1152" height="537" alt="image" src="https://github.com/user-attachments/assets/e6f27a0f-c106-481c-9ede-7f64bf273338" />
+<br>
+Esse código realiza um loop que para cada item na Model ele realiza o código. Além disso, por meio desses códigos "@Html.DisplayFor(modelItem => item.Modelo)", que são usado em View Razor, eles exibem os valores das propriedades da Model.
+<br>
+<br>
+
+<img width="1205" height="699" alt="image" src="https://github.com/user-attachments/assets/237abc5d-cfbb-4911-ac32-8f32ca6948f7" />
+Aqui está um exemplo de como foi implementado o formulário de login. O código começa definindo a model Usuario para depois usar seus atributos como "asp-for" nos "inputs", que são as caixas de texto onde o usuário ira preencher suas informações.
+<br>
+Esse formulário precisa ter o "method='post'"pois ele vai enviar os dados recebidos para o banco.
