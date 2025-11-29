@@ -36,3 +36,13 @@ Temos a View de login que usa a classe Usuario para fazer login com os atributos
 <img width="541" height="348" alt="image" src="https://github.com/user-attachments/assets/d1b7f311-8741-4da8-bbfb-aed722ef72b4" /><br>
 A parte de cadastro do usuário segue o mesmo código de cadastro do cartão, a diferença vai ser de qual repositório vem o método de cadastro.
 
+### Pedido
+<img width="1277" height="256" alt="image" src="https://github.com/user-attachments/assets/51b8baf0-5347-4093-b063-0cb697d37576" />
+No caso da Controller Pedido, ela precisou de três instâncias no construtor, uma pra Interface do pedido, outra do cliente e outra para o repositório do login.
+<br>
+<br>
+
+<img width="920" height="486" alt="image" src="https://github.com/user-attachments/assets/a8543de4-0265-4e13-8908-1da835e94c19" />
+A View resumo vai retornar o método "ObterTodosPedidos" que vai listar todos os atributos escolhidos pelo cliente e listar eles na View (essa parte vai ser mostrada mais para frente).
+<br>
+Já a View da compra confere se o usuário está logado, se ele estiver ele retorna para a View e exibe o nome do cliente além de outras informações, senão, ela o direciona a página de login.
