@@ -63,3 +63,14 @@ Esse código possui uma chave usada para guardar o usuário dentro da sessão, a
 <img width="831" height="476" alt="image" src="https://github.com/user-attachments/assets/2ccdefc8-deb3-4e2a-be1a-2c8a5e8d4fb3" />
 <br>
 Aqui temos os métodos de Login e GetUsuario. O primeiro vai converter o objeto Usuario em JSON para que ele possa ser armazenado na sessão. Já o segundo verifica se já tem um usuário salvo na sessão, se existir, esse converte novamente o JSON para o objeto Usuario e retorna ele, porém se não tiver ninguém salvo, ele retorna um valor nulo.
+
+### Sessao
+<img width="706" height="264" alt="image" src="https://github.com/user-attachments/assets/643e8458-a3c1-4ca1-8fcc-47ad5cb0883b" />
+<br>
+ASP.NET Core injeta automaticamente o IHttpContextAccessor no construtor, então ele é guardado na variável "_context" para ser usado nos métodos da classe. Isso permite que a classe possa ler, escrever e remover valores da sessão
+<br>
+<br>
+
+<img width="822" height="528" alt="image" src="https://github.com/user-attachments/assets/c1c7f496-f86f-4e63-809f-d38303439d04" /><br>
+<img width="1004" height="557" alt="image" src="https://github.com/user-attachments/assets/b44dff5d-6e95-4919-afca-972f8eb3de0c" /><br>
+Esses são todos os métodos usados na classe da Sessao, cada qual com a sua função.
