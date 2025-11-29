@@ -52,7 +52,9 @@ Já a View da compra confere se o usuário está logado, se ele estiver ele reto
 Aqui foi criado a pasta do Login e da Sessão, sendo uma servindo para armazenar os métodos de Login e GetUsuario, e a outra para gerenciar a sessão.
 
 ### LoginUsuario
-Define a classe LoginUsuario, responsável por salvar um usuário logado na sessão e recuperar esse usuário depois. Ela faz isso transformando o objeto Usuario em JSON (serialização) para armazenar na sessão, e depois convertendo de volta para objeto (deserialização).<br>
+Define a classe LoginUsuario, responsável por salvar um usuário logado na sessão e recuperar esse usuário depois. Ela faz isso transformando o objeto Usuario em JSON (serialização) para armazenar na sessão, e depois convertendo de volta para objeto (deserialização).
+<br>
+<br>
 <img width="694" height="268" alt="image" src="https://github.com/user-attachments/assets/5840039e-7b9f-4337-a3a9-9577c2fffe67" /><br>
 Esse código possui uma chave usada para guardar o usuário dentro da sessão, além disso ele instancia um objeto no construtor responsável por manipular a sessão.
 <br>
