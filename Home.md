@@ -33,6 +33,6 @@ Temos a View de login que usa a classe Usuario para fazer login com os atributos
 <br/>
 <br/>
 
-<img width="541" height="348" alt="image" src="https://github.com/user-attachments/assets/d1b7f311-8741-4da8-bbfb-aed722ef72b4" />
+<img width="541" height="348" alt="image" src="https://github.com/user-attachments/assets/d1b7f311-8741-4da8-bbfb-aed722ef72b4" /><br>
 A parte de cadastro do usuário segue o mesmo código de cadastro do cartão, a diferença vai ser de qual repositório vem o método de cadastro.
 
