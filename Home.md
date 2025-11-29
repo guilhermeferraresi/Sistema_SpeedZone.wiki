@@ -74,3 +74,15 @@ ASP.NET Core injeta automaticamente o IHttpContextAccessor no construtor, então
 <img width="822" height="528" alt="image" src="https://github.com/user-attachments/assets/c1c7f496-f86f-4e63-809f-d38303439d04" /><br>
 <img width="1004" height="557" alt="image" src="https://github.com/user-attachments/assets/b44dff5d-6e95-4919-afca-972f8eb3de0c" /><br>
 Esses são todos os métodos usados na classe da Sessao, cada qual com a sua função.
+
+## Models
+<img width="300" height="211" alt="image" src="https://github.com/user-attachments/assets/0b3f9607-3d7b-4db8-96f9-0c10a2dd0aca" />
+<br>
+Aqui ficam todos os modelos/classes, que são uma representação de algo do mundo real no sistema.
+<br>
+<br>
+
+<img width="628" height="519" alt="image" src="https://github.com/user-attachments/assets/e04d44ac-99ef-472d-9c71-5ede1f1eb15c" />
+<br>
+Eles funcionam passando todos os atributos, colocando seus tipos de dados e se é um atributo que só vai ser visível por essa classe, ou seja "private" ou se ele será "public" e vai poder ser visualizado e editado por outras classes e repositórios.
+Todos os arquivos da pasta Model seguem essa mesma estrutura.
