@@ -1,8 +1,19 @@
 # Detalhamento SpeedZone
 
 ## Pasta wwwroot 
-<img width="430" height="683" alt="image" src="https://github.com/user-attachments/assets/6f71c08f-3043-481d-9a59-56796a8b80c7" />
-
+<img width="430" height="683" alt="image" src="https://github.com/user-attachments/assets/6f71c08f-3043-481d-9a59-56796a8b80c7" /><br>
 Nesta pasta ficaram as pastas contendo as imagens, os arquivos de estilização em CSS e os arquivos de código em JS para dar algumas funcionalidades adicionais no sistema. <br/>
 Nós separamos a parte de estilização em vários arquivos em CSS, cada qual representando o código para uma página. Com isso, fica mais fácil a manutenção do código durante o desenvolvimento do trabalho. <br/>
 O mesmo foi feito com o código em JS, os arquivos foram separados por funções das páginas.
+
+## Controllers
+<img width="458" height="177" alt="image" src="https://github.com/user-attachments/assets/76041f62-cc51-4659-83bd-150368861ced" /><br>
+Nós organizamos o sistema em 5 controllers, a Home, onde ficam as páginas iniciais, Pagamento, onde está as telas e funções de pagamento, Pedido, que abriga a tela de compras e resumo do pedido, Personalização que possui a tela das marcas e a de personalização propriamente dito, e por fim Usuário, que contém a tela e as funcionalidades do cadastro e login do cliente
+
+### Home
+<img width="733" height="334" alt="image" src="https://github.com/user-attachments/assets/2fee1747-fffb-4e2f-a6f3-4bc717faf216" /><br>
+Esse código inicia a Controller e cria a ação para as Views. Ele se mantém em todos os outros controller, vai diferir apenas os nomes das View e o da Controller. 
+
+### Pagamento
+<img width="775" height="586" alt="image" src="https://github.com/user-attachments/assets/816490f7-c672-4603-bf33-7fa3c5c89241" /><br>
+Além do código padrão inicial, algumas Controllers vão ter funções específicas e vão necessitar de construtores, que instanciam nesse caso uma Interface, que será detalhada mais para frente, e também precisam do par GET e POST da View, onde o primeiro apenas cria a View normalmente e o segundo envia algum dado, nesse caso um formulário contendo as informações do cartão para cadastrar no banco de dados.
