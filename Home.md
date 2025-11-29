@@ -21,3 +21,10 @@ Esse código inicia a Controller e cria a ação para as Views. Ele se mantém e
 ### Pagamento
 <img width="775" height="586" alt="image" src="https://github.com/user-attachments/assets/816490f7-c672-4603-bf33-7fa3c5c89241" /><br>
 Além do código padrão inicial, algumas Controllers vão ter funções específicas e vão necessitar de construtores, que instanciam nesse caso uma Interface, que será detalhada mais para frente, e também precisam do par GET e POST da View, onde o primeiro apenas cria a View normalmente e o segundo envia algum dado, nesse caso um formulário contendo as informações do cartão para cadastrar no banco de dados.
+
+### Usuário
+<img width="939" height="208" alt="image" src="https://github.com/user-attachments/assets/4d1ade0b-4a09-4ac1-805d-47c6395bd499" />
+A Controller do usuário é um pouco mais complexa. O construtor dele instancia tanto a Interface do cliente quando o repositório que contem a parte do login e controle de sessão.
+
+<img width="1297" height="544" alt="image" src="https://github.com/user-attachments/assets/ff661f10-cd7d-4f62-a745-6921cd4a327a" />
+Temos a View de login que usa a classe Usuario para fazer login com os atributos de e-mail e senha. Nela é feita uma verificação para ver se o login foi realizado, caso tenha sido, ele muda a sessão da página, caso tenha falhado, ele exibe uma mensagem pro usuário falando para verificar os dados e inserir corretamente.
