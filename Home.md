@@ -114,7 +114,20 @@ Logo em seguida declaramos a variável que vai armazenar a string de conexão co
 <br>
 <br>
 
+### Método de Cadastro
 <img width="1394" height="646" alt="image" src="https://github.com/user-attachments/assets/2d6fb2f0-8891-4387-b657-84ae9b7dd7e5" />
 <br>
+Esse é o método de cadastro do usuário. Para cadastrar os dados usamos o código em MySQL e passamos como parâmetros os atributos do objeto Usuario
 
+### Método de Login
+<img width="1189" height="359" alt="image" src="https://github.com/user-attachments/assets/16b313f2-7c95-4f5a-a2b3-941e41c8d89d" />
+<img width="802" height="449" alt="image" src="https://github.com/user-attachments/assets/4ba45121-2446-4782-9443-444b4aa76bbd" />
+Nesse método realizamos uma consulta no banco passando o email e senha como parâmetros e verificando se o banco retorna algo ou se vai vir nulo, ou seja, se tem um usuário com esse email e senha ou não.
 
+### Método de Lista
+<img width="957" height="697" alt="image" src="https://github.com/user-attachments/assets/479ad005-8b05-4060-8842-36a7f11e6337" />
+Esse método retorna todos os pedidos cadastrados. A lista "pedidos" armazenará todos os pedidos lidos no banco.
+<br>
+Depois, os dados são guardados no "DataTable" que funciona como uma tabela em memória. Após isso, o código converte cada linha da tabela em um novo objeto da classe "Pedido".
+<br>
+Por fim, será retornado uma lista que contem os pedidos obtidos.
