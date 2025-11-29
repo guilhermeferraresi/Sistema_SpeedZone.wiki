@@ -85,4 +85,35 @@ Aqui ficam todos os modelos/classes, que são uma representação de algo do mun
 <img width="628" height="519" alt="image" src="https://github.com/user-attachments/assets/e04d44ac-99ef-472d-9c71-5ede1f1eb15c" />
 <br>
 Eles funcionam passando todos os atributos, colocando seus tipos de dados e se é um atributo que só vai ser visível por essa classe, ou seja "private" ou se ele será "public" e vai poder ser visualizado e editado por outras classes e repositórios.
+<br>
 Todos os arquivos da pasta Model seguem essa mesma estrutura.
+
+## Repository
+<img width="408" height="363" alt="image" src="https://github.com/user-attachments/assets/c4d7288b-6fe5-4e39-8db8-45f2c7931e82" />
+<br>
+Nessa pasta estão os arquivos "Repository" que vão servir para criar os métodos para manipular dados do banco de dados, seja inserir ou buscar dados. <br>
+Já dentro da pasta Contract estão as Interfaces, que vão definir os métodos para o repositório implementar.
+<br>
+<br>
+
+### Interface
+<img width="539" height="279" alt="image" src="https://github.com/user-attachments/assets/1c6823b3-2a51-43b2-a381-c74e07d19da5" />
+<br>
+O código na Interface é bem simples, ele apenas define esses métodos. Aqui ele esta definindo o método de login, tendo como parâmetros o Email e Senha do objeto Uuario, e o método de cadastro, onde é passado o objeto Usuario.
+<br>
+<br>
+<img width="519" height="137" alt="image" src="https://github.com/user-attachments/assets/9f3e7221-706b-44c0-bddd-72c2fe0876b4" />
+<br>
+Nesse caso o método vai enumerar e listar os atributos da classe Pedido.
+
+### Repository
+<img width="693" height="210" alt="image" src="https://github.com/user-attachments/assets/f4e8bec2-0e10-4cb7-8f4f-ef884ae9fea6" />
+Na primeira parte do código, ele está declarando o repositório e herdando a Interface "IClienteRepository"
+<br>
+Logo em seguida declaramos a variável que vai armazenar a string de conexão com o banco de dados e passamos a string pra ela por meio do construtor.
+<br>
+<br>
+
+<img width="1394" height="646" alt="image" src="https://github.com/user-attachments/assets/2d6fb2f0-8891-4387-b657-84ae9b7dd7e5" />
+
+
