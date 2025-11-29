@@ -25,7 +25,8 @@ Além do código padrão inicial, algumas Controllers vão ter funções especí
 ### Usuário
 <img width="939" height="208" alt="image" src="https://github.com/user-attachments/assets/4d1ade0b-4a09-4ac1-805d-47c6395bd499" />
 A Controller do usuário é um pouco mais complexa. O construtor dele instancia tanto a Interface do cliente quando o repositório que contem a parte do login e controle de sessão.
-<br>
+<br/>
+<br/>
 
 <img width="1297" height="544" alt="image" src="https://github.com/user-attachments/assets/ff661f10-cd7d-4f62-a745-6921cd4a327a" />
 Temos a View de login que usa a classe Usuario para fazer login com os atributos de e-mail e senha. Nela é feita uma verificação para ver se o login foi realizado, caso tenha sido, ele muda a sessão da página, caso tenha falhado, ele exibe uma mensagem pro usuário falando para verificar os dados e inserir corretamente.
